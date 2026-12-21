@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2026-12-17T12:00:00.000Z" agent="Claude Code" version="24.0.0" type="device">
+  <diagram id="subspacelogistics-arch" name="SubspaceLogistics Network Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="reg" value="Registry subspacelogistics:conduit_type&#xa;ConduitType(group, tier, color, IConduitTicker, item)&#xa;Energy / Fluid / Item x3 tiers + Redstone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#00e5ff;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="320" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="be" value="ConduitBundleBlockEntity&#xa;ConduitEntry[group]: configs, upgrades,&#xa;link / external masks, buffer share" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e1b4b;strokeColor=#9d4edd;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="40" width="320" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mgr" value="ConduitNetworkManager (server-wide)&#xa;refresh queue -> lazy BFS rebuild -> tick networks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#ffb703;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="190" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="net" value="ConduitNetwork&#xa;members, external connections, shared RF/mB buffer, 16 redstone channels" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#06d6a0;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="310" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="node" value="Quantum Link Node&#xa;FrequencyKey(owner|public, freq)&#xa;DIRECT link: same dim, within range" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#7b2cbf;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="800" y="190" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nexus" value="Quantum Routing Nexus (3x3x3)&#xa;NEXUS link: unlimited range + cross-dimension&#xa;RF upkeep per link" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#b026ff;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="800" y="310" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="model" value="ConduitBundleModel (DynamicBlockStateModel)&#xa;ModelData ConduitRenderData -> cached quads" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#94a3b8;fontColor=#f8fafc;strokeWidth=2;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="190" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#00e5ff;strokeWidth=2;" edge="1" parent="1" source="reg" target="be"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" value="refreshConnections" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#9d4edd;fontColor=#f8fafc;strokeWidth=2;" edge="1" parent="1" source="be" target="mgr"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="build / tick" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#ffb703;fontColor=#f8fafc;strokeWidth=2;" edge="1" parent="1" source="mgr" target="net"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="partnersOf" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#7b2cbf;fontColor=#f8fafc;strokeWidth=2;" edge="1" parent="1" source="mgr" target="node"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" value="isNexusOnline(owner)" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#b026ff;fontColor=#f8fafc;strokeWidth=2;" edge="1" parent="1" source="node" target="nexus"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="ModelData" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#94a3b8;fontColor=#f8fafc;strokeWidth=2;dashed=1;" edge="1" parent="1" source="be" target="model"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

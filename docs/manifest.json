@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "SubspaceSuite",
+  "author": "TheDarkOneKiller",
+  "loader": "NeoForge",
+  "mc_versions": [
+    "26.2",
+    "26.1.2",
+    "1.21.1"
+  ],
+  "modules": [
+    {
+      "id": "subspacelib",
+      "name": "SubspaceLib",
+      "version": "1.3.1",
+      "distribution": "jar-in-jar",
+      "bundled_in": "subspacefoundation",
+      "summary": "Pure technical core library for RF energy, multi-tank fluids, configurable I/O sides, augments, wrench linking, 3D laser/hologram rendering, and multiblock cinematics, and the native subspacelib:heat capability."
+    },
+    {
+      "id": "subspacefoundation",
+      "name": "SubspaceFoundation",
+      "version": "1.3.2",
+      "distribution": "standalone",
+      "summary": "Shared Subspace gameplay foundation: 11 animated fluids, Phasite/Plasmarite/Singulite materials, shared machine frames, Liquefiers, Subspace Relay, Wrench, and Hardware Augments."
+    },
+    {
+      "id": "subspaceprint",
+      "name": "SubspacePrint",
+      "version": "1.1.2",
+      "distribution": "standalone",
+      "summary": "3D Laser Printing & Wireless Harvesting module: Subspace/Quantum Projectors, 4-tier Optical Print Lenses, Print Pattern Cards, Wireless Laser Harvester, and the 3x3x3 cinematic Subspace Print Matrix."
+    },
+    {
+      "id": "subspacepower",
+      "name": "SubspacePower",
+      "version": "1.2.1",
+      "distribution": "standalone",
+      "summary": "High-tech RF Power Generation & Storage module: Subspace Fluid Dynamo, Quantum Energy Cell (5M-25M+ RF), and the 3x3x3 cinematic Living Singularity Reactor with dynamic heat/resonance, coolants, Overdrive catalysts, and safe SCRAM."
+    },
+    {
+      "id": "subspacelogistics",
+      "name": "SubspaceLogistics",
+      "version": "1.2.2",
+      "distribution": "standalone",
+      "summary": "Conduit networks & wireless logistics module: EnderIO-style combined Energy/Fluid/Item/Redstone conduit bundles in 3 tiers (Phasite/Plasmarite/Singulite), per-connection augments & filters, Quantum Link Nodes, and the 3x3x3 cinematic Quantum Routing Nexus (unlimited range, cross-dimension). v1.1.0: Thermo conduits (native heat + Mekanism bridge) and optional ME (AE2), Refined Storage and Gas (Mekanism) conduits."
+    },
+    {
+      "id": "subspacestorage",
+      "name": "SubspaceStorage",
+      "version": "1.1.2",
+      "distribution": "standalone",
+      "summary": "Mass storage module: Functional-Storage-style item & fluid drawers (1x1, 1x2, 2x2), compacting and quantum drawers, 5 capacity multipliers (x4 to x64) plus Downgrade and 5 utility upgrades, Configuration Tool, Storage Controller, and the 3x3x3 Quantum Archive multiblock (64 item types, 16 fluid types, RF upkeep). MC 1.21.1, 26.1.2 & 26.2."
+    },
+    {
+      "id": "subspacefishing",
+      "name": "SubspaceFishing",
+      "version": "1.0.0",
+      "distribution": "standalone",
+      "summary": "Dimensional rift fishing & anomaly harvesting module: 4-tier RF fishing rods with Overclock windows, 5 dimensional baits, Rift Grenade, 4 augments, Rift Projector, Subspace Auto-Angler, 10 WTF dimensional fish, Wormhole Crate, and the Rift Strider mini-boss. MC 26.2."
+    }
+  ],
+  "audiences": [
+    "players",
+    "modpacks",
+    "developers"
+  ],
+  "pages": [
+    {
+      "id": "overview",
+      "slug": "overview",
+      "audience": "players",
+      "module": "subspacesuite",
+      "title": "SubspaceSuite Overview",
+      "summary": "High-level introduction to the SubspaceSuite modular ecosystem.",
+      "path": "docs/README.md",
+      "order": 0,
+      "tags": [
+        "overview",
+        "architecture"
+      ]
+    },
+    {
+      "id": "players-getting-started",
+      "slug": "getting-started",
+      "audience": "players",
+      "module": "subspacefoundation",
+      "title": "Getting Started with SubspaceFoundation",
+      "summary": "First steps, installing SubspaceFoundation, and crafting your first Liquefier and Subspace fluids.",
+      "path": "docs/players/getting-started.md",
+      "order": 10,
+      "tags": [
+        "guide",
+        "beginner",
+        "skyblock"
+      ]
+    },
+    {
+      "id": "players-materials-frames",
+      "slug": "materials-and-frames",
+      "audience": "players",
+      "module": "subspacefoundation",
+      "title": "Materials & Shared Machine Frames",
+      "summary": "Phasite, Plasmarite, Singulite, Subspace Alloy, and unified Machine Frames.",
+      "path": "docs/players/materials-and-frames.md",
+      "order": 20,
+      "tags": [
+        "materials",
+        "phasite",
+        "plasmarite",
+        "singulite",
+        "frames"
+      ]
+    },
+    {
+      "id": "players-fluids-liquefiers",
+      "slug": "fluids-and-liquefiers",
+      "audience": "players",
+      "module": "subspacefoundation",
+      "title": "11 Animated Subspace Fluids & Liquefiers",
+      "summary": "Producing all 11 Subspace fluids, Fluid Singularity Reactions, and upgrading to the Quantum Liquefier.",
+      "path": "docs/players/fluids-and-liquefiers.md",
+      "order": 30,
+      "tags": [
+        "fluids",
+        "liquefier",
+        "quantum-liquefier"
+      ]
+    },
+    {
+      "id": "players-relay-augments",
+      "slug": "relay-and-augments",
+      "audience": "players",
+      "module": "subspacefoundation",
+      "title": "Subspace Relay, Wrench & Hardware Augments",
+      "summary": "Wireless RF/Fluid/Item networking with the Subspace Relay, Wrench linking, and machine augments.",
+      "path": "docs/players/relay-and-augments.md",
+      "order": 40,
+      "tags": [
+        "relay",
+        "wrench",
+        "augments",
+        "wireless"
+      ]
+    },
+    {
+      "id": "players-worldgen-nexus",
+      "slug": "worldgen-and-nexus",
+      "audience": "players",
+      "module": "subspacefoundation",
+      "title": "Dimensional Ores, Fluid Geodes & Resonance Nexus",
+      "summary": "Finding Phasite, Plasmarite, and Singulite ores, sealed underground fluid geodes, and assembling the 3x3x3 Subspace Resonance Nexus with a 3D laser welding cinematic.",
+      "path": "docs/players/worldgen-and-nexus.md",
+      "order": 50,
+      "tags": [
+        "worldgen",
+        "ores",
+        "geodes",
+        "multiblock",
+        "cinematic"
+      ]
+    },
+    {
+      "id": "players-subspaceprint",
+      "slug": "subspaceprint-guide",
+      "audience": "players",
+      "module": "subspaceprint",
+      "title": "SubspacePrint — 3D Laser Printing & Wireless Harvesting",
+      "summary": "Complete player guide to Subspace & Quantum Projectors, 4-tier Optical Print Lenses, Print Pattern Cards, Wireless Laser Harvesters, and the 3x3x3 Subspace Print Matrix multiblock.",
+      "path": "docs/players/subspaceprint-guide.md",
+      "order": 60,
+      "tags": [
+        "subspaceprint",
+        "projector",
+        "harvester",
+        "lenses",
+        "multiblock",
+        "hologram"
+      ]
+    },
+    {
+      "id": "players-subspacepower",
+      "slug": "subspacepower-guide",
+      "audience": "players",
+      "module": "subspacepower",
+      "title": "SubspacePower — Fluid Dynamos, Quantum Energy Cells & Living Singularity Reactor",
+      "summary": "Complete player guide to SubspacePower: Subspace Fluid Dynamo, Quantum Energy Cell, 3x3x3 Living Singularity Reactor multiblock with 3D holographic core, resonance scaling, coolants, Overdrive catalysts, and safe SCRAM.",
+      "path": "docs/players/subspacepower-guide.md",
+      "order": 70,
+      "tags": [
+        "subspacepower",
+        "dynamo",
+        "energy-cell",
+        "reactor",
+        "multiblock",
+        "singularity",
+        "rf",
+        "fuels",
+        "coolants"
+      ]
+    },
+    {
+      "id": "players-subspacelogistics",
+      "slug": "subspacelogistics-guide",
+      "audience": "players",
+      "module": "subspacelogistics",
+      "title": "SubspaceLogistics — Combined Conduits, Quantum Link Nodes & Routing Nexus",
+      "summary": "Complete player guide to SubspaceLogistics: EnderIO-style combined Energy/Fluid/Item/Redstone conduit bundles in 3 tiers, per-connection settings, augments and filters, Quantum Link Nodes, and the 3x3x3 cinematic Quantum Routing Nexus.",
+      "path": "docs/players/subspacelogistics-guide.md",
+      "order": 80,
+      "tags": [
+        "subspacelogistics",
+        "conduits",
+        "energy",
+        "fluid",
+        "items",
+        "redstone",
+        "filters",
+        "augments",
+        "wireless",
+        "multiblock"
+      ]
+    },
+    {
+      "id": "players-subspacestorage",
+      "slug": "subspacestorage-guide",
+      "audience": "players",
+      "module": "subspacestorage",
+      "title": "SubspaceStorage — Drawers, Quantum Drawer, Storage Controller & Quantum Archive",
+      "summary": "Complete player guide to SubspaceStorage: item and fluid drawers (1x1, 1x2, 2x2), compacting and quantum drawers, capacity and utility upgrades, the Configuration Tool, the Storage Controller and the 3x3x3 Quantum Archive multiblock.",
+      "path": "docs/players/subspacestorage-guide.md",
+      "order": 90,
+      "tags": [
+        "subspacestorage",
+        "storage",
+        "drawers",
+        "upgrades",
+        "compacting",
+        "quantum",
+        "controller",
+        "multiblock"
+      ]
+    },
+    {
+      "id": "players-subspacefishing",
+      "slug": "subspacefishing-guide",
+      "audience": "players",
+      "module": "subspacefishing",
+      "title": "SubspaceFishing — Dimensional Rift Fishing & Anomalies",
+      "summary": "Player guide to SubspaceFishing rods, baits, Rift Projector, Subspace Auto-Angler, augments, Rift Grenade, and dimensional catches.",
+      "path": "docs/players/subspacefishing-guide.md",
+      "order": 100,
+      "tags": [
+        "subspacefishing",
+        "fishing",
+        "rifts",
+        "rods",
+        "baits",
+        "augments"
+      ]
+    },
+    {
+      "id": "modpacks-config-reference",
+      "slug": "config-reference",
+      "audience": "modpacks",
+      "module": "subspacefoundation",
+      "title": "Complete Configuration Reference",
+      "summary": "Every option in subspacelib-client.toml and subspacefoundation-server.toml explained with units, ranges, and modpack tips.",
+      "path": "docs/modpacks/config-reference.md",
+      "order": 10,
+      "tags": [
+        "config",
+        "toml",
+        "balancing",
+        "skyblock"
+      ]
+    },
+    {
+      "id": "modpacks-datapack-schema",
+      "slug": "datapack-schema",
+      "audience": "modpacks",
+      "module": "subspacefoundation",
+      "title": "DataPack JSON Recipe Schema",
+      "summary": "Complete JSON schema for subspacefoundation:liquefying recipes and #c:* material/fluid tags.",
+      "path": "docs/modpacks/datapack-schema.md",
+      "order": 20,
+      "tags": [
+        "datapack",
+        "recipes",
+        "json",
+        "tags"
+      ]
+    },
+    {
+      "id": "modpacks-kubejs",
+      "slug": "kubejs-examples",
+      "audience": "modpacks",
+      "module": "subspacefoundation",
+      "title": "KubeJS Recipe Examples",
+      "summary": "Copy-paste ServerEvents.recipes examples for adding and removing SubspaceFoundation liquefying recipes in KubeJS.",
+      "path": "docs/modpacks/kubejs-examples.md",
+      "order": 30,
+      "tags": [
+        "kubejs",
+        "scripts",
+        "modpacks"
+      ]
+    },
+    {
+      "id": "modpacks-crafttweaker",
+      "slug": "crafttweaker-examples",
+      "audience": "modpacks",
+      "module": "subspacefoundation",
+      "title": "CraftTweaker ZenScript Examples",
+      "summary": "Copy-paste ZenScript examples for customizing SubspaceFoundation recipes with CraftTweaker.",
+      "path": "docs/modpacks/crafttweaker-examples.md",
+      "order": 40,
+      "tags": [
+        "crafttweaker",
+        "zenscript",
+        "modpacks"
+      ]
+    },
+    {
+      "id": "modpacks-subspaceprint",
+      "slug": "subspaceprint-config-and-recipes",
+      "audience": "modpacks",
+      "module": "subspaceprint",
+      "title": "SubspacePrint Configuration, DataPack Schema, KubeJS & CraftTweaker",
+      "summary": "Exhaustive reference for subspaceprint-server.toml, flat JSON subspaceprint:printing recipes, and copy-paste KubeJS / CraftTweaker scripts.",
+      "path": "docs/modpacks/subspaceprint-config-and-recipes.md",
+      "order": 50,
+      "tags": [
+        "subspaceprint",
+        "config",
+        "datapack",
+        "kubejs",
+        "crafttweaker",
+        "recipes"
+      ]
+    },
+    {
+      "id": "modpacks-subspacepower",
+      "slug": "subspacepower-config-and-recipes",
+      "audience": "modpacks",
+      "module": "subspacepower",
+      "title": "SubspacePower Configuration, DataPack Schema, KubeJS & CraftTweaker",
+      "summary": "Exhaustive reference for subspacepower-server.toml, flat JSON schemas for subspacepower:fuel and subspacepower:coolant recipes, and copy-paste KubeJS / CraftTweaker scripts.",
+      "path": "docs/modpacks/subspacepower-config-and-recipes.md",
+      "order": 60,
+      "tags": [
+        "subspacepower",
+        "config",
+        "toml",
+        "datapack",
+        "recipes",
+        "kubejs",
+        "crafttweaker",
+        "fuels",
+        "coolants"
+      ]
+    },
+    {
+      "id": "modpacks-subspacelogistics",
+      "slug": "subspacelogistics-config-and-recipes",
+      "audience": "modpacks",
+      "module": "subspacelogistics",
+      "title": "SubspaceLogistics Configuration, Recipes, KubeJS & CraftTweaker",
+      "summary": "Exhaustive reference for subspacelogistics-server.toml (per-tier conduit throughput, augments, network limits, Quantum Link Nodes, Routing Nexus), vanilla-format crafting recipes, tags, and copy-paste KubeJS / CraftTweaker scripts.",
+      "path": "docs/modpacks/subspacelogistics-config-and-recipes.md",
+      "order": 70,
+      "tags": [
+        "subspacelogistics",
+        "config",
+        "toml",
+        "recipes",
+        "kubejs",
+        "crafttweaker",
+        "balancing",
+        "conduits"
+      ]
+    },
+    {
+      "id": "modpacks-subspacestorage",
+      "slug": "subspacestorage-config-and-recipes",
+      "audience": "modpacks",
+      "module": "subspacestorage",
+      "title": "SubspaceStorage Configuration, Recipes, KubeJS & CraftTweaker",
+      "summary": "Exhaustive reference for subspacestorage-server.toml (drawer capacities, upgrade multipliers, utility upgrades, controller range, Quantum Archive limits and upkeep), vanilla-format crafting recipes, tags, and balancing tips.",
+      "path": "docs/modpacks/subspacestorage-config-and-recipes.md",
+      "order": 80,
+      "tags": [
+        "subspacestorage",
+        "config",
+        "toml",
+        "recipes",
+        "kubejs",
+        "crafttweaker",
+        "balancing",
+        "drawers"
+      ]
+    },
+    {
+      "id": "modpacks-subspacefishing",
+      "slug": "subspacefishing-config-and-recipes",
+      "audience": "modpacks",
+      "module": "subspacefishing",
+      "title": "SubspaceFishing Configuration, Tags & Recipes",
+      "summary": "Reference for subspacefishing-server.toml, item/block tags, and crafting recipes using SubspaceFoundation materials.",
+      "path": "docs/modpacks/subspacefishing-config-and-recipes.md",
+      "order": 90,
+      "tags": [
+        "subspacefishing",
+        "config",
+        "tags",
+        "recipes"
+      ]
+    },
+    {
+      "id": "developers-gradle-setup",
+      "slug": "gradle-setup",
+      "audience": "developers",
+      "module": "subspacelib",
+      "title": "Gradle Setup & Multi-Version Architecture",
+      "summary": "How to depend on SubspaceLib and SubspaceFoundation in NeoForge 26.2 / 26.1.2 (Java 25) and 1.21.1 (Java 21).",
+      "path": "docs/developers/getting-started-gradle.md",
+      "order": 10,
+      "tags": [
+        "gradle",
+        "neoforge",
+        "setup",
+        "jarjar"
+      ]
+    },
+    {
+      "id": "developers-subspacelib-api",
+      "slug": "subspacelib-api",
+      "audience": "developers",
+      "module": "subspacelib",
+      "title": "SubspaceLib Java API Reference",
+      "summary": "Using ScalableEnergyHandler, MultiFluidTankHandler, FluidBucketHelper, SideIoConfig, BaseMachineMenu, SubspaceRenderGeometry, and IMultiblockCinematic.",
+      "path": "docs/developers/subspacelib-api.md",
+      "order": 20,
+      "tags": [
+        "api",
+        "java",
+        "rendering",
+        "fluids",
+        "energy"
+      ]
+    },
+    {
+      "id": "developers-cinematic-api",
+      "slug": "cinematic-multiblock-api",
+      "audience": "developers",
+      "module": "subspacelib",
+      "title": "SubspaceCinematicEngine & Multiblock API",
+      "summary": "How any SubspaceSuite module can trigger 3D levitation, laser-welding, shockwave, and skippable camera cinematics on multiblock assembly.",
+      "path": "docs/developers/cinematic-multiblock-api.md",
+      "order": 25,
+      "tags": [
+        "api",
+        "cinematics",
+        "multiblock",
+        "rendering"
+      ]
+    },
+    {
+      "id": "developers-subspacefoundation-api",
+      "slug": "subspacefoundation-api",
+      "audience": "developers",
+      "module": "subspacefoundation",
+      "title": "SubspaceFoundation Integration API",
+      "summary": "Reusing FoundationAugmentContainer, FoundationFluids, SubspaceWrench linking, and shared machine frames in addon modules.",
+      "path": "docs/developers/subspacefoundation-api.md",
+      "order": 30,
+      "tags": [
+        "api",
+        "addons",
+        "augments",
+        "fluids"
+      ]
+    },
+    {
+      "id": "developers-subspaceprint-api",
+      "slug": "subspaceprint-api",
+      "audience": "developers",
+      "module": "subspaceprint",
+      "title": "SubspacePrint Developer & Addon API",
+      "summary": "Extending SubspacePrint with custom Optical Print Lenses, querying subspaceprint:printing recipes, and integrating with Projectors and Laser Harvesters.",
+      "path": "docs/developers/subspaceprint-api.md",
+      "order": 35,
+      "tags": [
+        "developers",
+        "api",
+        "subspaceprint",
+        "lenses",
+        "recipes"
+      ]
+    },
+    {
+      "id": "developers-subspacepower-api",
+      "slug": "subspacepower-api",
+      "audience": "developers",
+      "module": "subspacepower",
+      "title": "SubspacePower Developer & Addon API",
+      "summary": "Integrating with SubspacePower: querying subspacepower:fuel and subspacepower:coolant recipes, reading Living Singularity Reactor telemetry, and extending SubspacePower machines on NeoForge 26.2, 26.1.2 and 1.21.1.",
+      "path": "docs/developers/subspacepower-api.md",
+      "order": 40,
+      "tags": [
+        "developers",
+        "api",
+        "subspacepower",
+        "reactor",
+        "recipes",
+        "capabilities",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "developers-subspacelogistics-api",
+      "slug": "subspacelogistics-api",
+      "audience": "developers",
+      "module": "subspacelogistics",
+      "title": "SubspaceLogistics Developer & Addon API",
+      "summary": "Architecture of SubspaceLogistics conduit networks (custom conduit_type registry, IConduitTicker, ConduitNetworkManager, buffer persistence), capability expectations, Quantum Link Node pairing rules, and how to add custom conduit types on NeoForge 26.2, 26.1.2 and 1.21.1.",
+      "path": "docs/developers/subspacelogistics-api.md",
+      "order": 45,
+      "tags": [
+        "developers",
+        "api",
+        "subspacelogistics",
+        "conduits",
+        "registry",
+        "capabilities",
+        "networks",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "developers-subspacestorage-api",
+      "slug": "subspacestorage-api",
+      "audience": "developers",
+      "module": "subspacestorage",
+      "title": "SubspaceStorage Developer & Addon API",
+      "summary": "Architecture of SubspaceStorage (transactional compartment storages, ResourceHandler capabilities, upgrades, quantum frequencies, Storage Controller aggregation, Quantum Archive multiblock) and integration points on NeoForge 26.2.",
+      "path": "docs/developers/subspacestorage-api.md",
+      "order": 50,
+      "tags": [
+        "developers",
+        "api",
+        "subspacestorage",
+        "storage",
+        "capabilities",
+        "transfer",
+        "multiblock",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "developers-subspacefishing-api",
+      "slug": "subspacefishing-api",
+      "audience": "developers",
+      "module": "subspacefishing",
+      "title": "SubspaceFishing Developer & Integration Guide",
+      "summary": "Overview of SubspaceFishing registries, capabilities, data components, networking, and datagen on NeoForge 26.2.",
+      "path": "docs/developers/subspacefishing-api.md",
+      "order": 55,
+      "tags": [
+        "subspacefishing",
+        "api",
+        "capabilities",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "developers-symfony-import",
+      "slug": "symfony-import-guide",
+      "audience": "developers",
+      "module": "subspacesuite",
+      "title": "Symfony Portal Import Contract",
+      "summary": "Specification of docs/manifest.json and Markdown YAML frontmatter for automated Symfony ingestion.",
+      "path": "docs/developers/symfony-import-guide.md",
+      "order": 40,
+      "tags": [
+        "symfony",
+        "documentation",
+        "frontmatter",
+        "api"
+      ]
+    }
+  ]
+}

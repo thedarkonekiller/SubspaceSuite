@@ -1,0 +1,47 @@
+<mxfile host="app.diagrams.net" modified="2026-12-17T08:30:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="subspacesuite-arch" name="SubspaceSuite 3-Tier Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lib" value="SubspaceLib (subspacelib)&#xa;100% Pure Technical Core (Jar-in-Jar)&#xa;• ScalableEnergyHandler &amp; MultiFluidTankHandler&#xa;• FluidBucketHelper &amp; SideIoConfig + Networking&#xa;• ILinkableMachine / IAugmentItem / IMultiblockCinematic&#xa;• SubspaceRenderGeometry &amp; BaseMachineMenu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#00e5ff;fontColor=#f8fafc;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="40" width="560" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="found" value="SubspaceFoundation (subspacefoundation)&#xa;Shared Gameplay Foundation (Bundles SubspaceLib via jarJar)&#xa;• 11 Animated Subspace Fluids + Stackable Buckets + Fluid Reactions&#xa;• Phasite / Plasmarite / Singulite / Subspace Alloy / Shared Frames&#xa;• Subspace Liquefier, Quantum Liquefier, Subspace Relay&#xa;• Subspace Wrench, Speed Coil, Energy Capacitor, Matter Catalyst" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e1b4b;strokeColor=#9d4edd;fontColor=#f8fafc;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="210" width="560" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="print" value="SubspacePrint&#xa;3D Laser Printing &amp; Harvesting" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#00f5d4;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="410" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="power" value="SubspacePower&#xa;Living Singularity Reactor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#ffb703;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="410" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bio" value="SubspaceBio&#xa;Rift Fishing &amp; 6-Face Farms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#06d6a0;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="410" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="echo" value="SubspaceEcho &amp; Rift&#xa;Ghost Echoes &amp; 1x1 Rooms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#ff70a6;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="690" y="410" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="more" value="Gear /&#xa;Dimensions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#94a3b8;fontColor=#f8fafc;strokeWidth=2;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="410" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="logistics" value="SubspaceLogistics&#xa;Combined Conduits &amp; Quantum Routing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#b026ff;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="530" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="logistics"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="storage" value="SubspaceStorage&#xa;Drawers &amp; Quantum Archive" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#b026ff;fontColor=#f8fafc;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="530" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="storage"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e1" value="jarJar + api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#00e5ff;fontColor=#00e5ff;strokeWidth=2;" edge="1" parent="1" source="lib" target="found">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="print"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="power"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="bio"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9d4edd;strokeWidth=2;" edge="1" parent="1" source="found" target="echo"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#94a3b8;strokeWidth=2;dashed=1;" edge="1" parent="1" source="found" target="more"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
