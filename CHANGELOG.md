@@ -10,6 +10,7 @@ Generated from git history.
 ## [Unreleased]
 
 ### Added
+- feat: add subspace-fishing module and update docs/config (`fc5285c`)
 - feat(datagen): generate foundation worldgen and biome modifiers (`1b2a86a`)
 - feat(datagen): generate all foundation recipes (`ee355ba`)
 - feat(datagen): generate loot tables of all foundation blocks (`38db758`)
@@ -23,6 +24,11 @@ Generated from git history.
 - fix(storage): create lock icon ItemStack lazily in DrawerRenderer (`5c905d1`)
 
 ### Changed
+- docs: add SubspaceFishing chapter to FR user manual (`ea1f959`)
+- ci: fetch CHANGELOG.md via GitHub API to support SHA-256 repos (`9dc3c7e`)
+- ci: checkout by ref with full depth in sync-changelog (`06ce4b3`)
+- ci: split changelog sync per sub-mod (`4e2ca70`)
+- ci: add changelog sync workflow for thedok-projects (`8fa9ce7`)
 - subspace-foundation: animate subspace alloy ingot, nugget, and block textures (`b08417b`)
 - subspace-storage: align drawer fluid, item, text, and lock rendering to inner frames (`630a04f`)
 - subspace-storage: replace drawer lock icon with phasite crystal padlock (`0064ef3`)
